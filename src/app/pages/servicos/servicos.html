@@ -1,0 +1,40 @@
+<main class="page-shell">
+  <section class="page-hero section-surface">
+    <div class="container narrow">
+      <span class="section-tag">Serviços</span>
+      <h1>Serviços</h1>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cards-grid four-columns service-grid">
+        <article class="info-card service-card" *ngFor="let item of services">
+          <div class="service-icon">✦</div>
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+          <a
+            [href]="getServiceLink(item.title)"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary service-button"
+          >
+            Solicitar informações
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta-section">
+    <div class="container cta-box small-box">
+      <div>
+        <span class="section-tag light">Atendimento personalizado</span>
+        <h2>Não encontrou o serviço que procura?</h2>
+        <p>Entre em contato para conversar sobre suas necessidades e verificar como posso ajudar.</p>
+      </div>
+
+      <a routerLink="/contato" class="btn btn-primary">Entrar em contato</a>
+    </div>
+  </section>
+</main>

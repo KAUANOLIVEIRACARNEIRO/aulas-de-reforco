@@ -1,0 +1,78 @@
+.page-hero {
+  padding: 3.5rem 0 1.5rem;
+}
+
+.section-surface {
+  background: transparent;
+}
+
+.narrow {
+  max-width: 800px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.about-copy h2 {
+  margin: 0 0 0.75rem;
+  color: #3d2654;
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  animation: fadeInUp 0.7s ease-out;
+}
+
+.highlight {
+  color: #7d5fa3;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.about-copy p {
+  margin-bottom: 1rem;
+  color: #5d5380;
+  font-size: 1.04rem;
+  animation: fadeInUp 0.7s ease-out 0.1s both;
+}
+
+.soft-section {
+  background: transparent;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-center h2 {
+  margin: 1rem 0;
+  color: #3d2654;
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  animation: fadeInUp 0.7s ease-out;
+}
+
+.text-center p {
+  margin: 0 auto;
+  max-width: 760px;
+  color: #466173;
+  font-size: 1.05rem;
+}
+
+.three-columns {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 820px) {
+  .about-grid,
+  .three-columns {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 620px) {
+  .about-grid,
+  .three-columns {
+    grid-template-columns: 1fr;
+  }
+}
