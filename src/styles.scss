@@ -8,13 +8,22 @@ html {
 
 body {
   margin: 0;
+  width: 100%;
+  min-width: 100%;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background-image: url('/images/mayra.fundo.jpg.png');
-  background-size: cover;
+  background-size: 100% 100%;
   background-position: center;
-  background-attachment: fixed; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed;
   color: #3d2654;
 }
+
+  @media (max-width: 768px) {
+    body {
+          background-position: 70% center;
+    }
+  }
 
 /* Animações de scroll */
 @keyframes fadeInUp {
